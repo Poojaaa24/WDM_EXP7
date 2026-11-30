@@ -1,10 +1,10 @@
 EX7 Implementation of Link Analysis using HITS Algorithm
-Name: RAGAVAN M
-Reg. No: 212224230216
-AIM: To implement Link Analysis using HITS Algorithm in Python.
-Description:
+### Name: POOJA U
+### Reg. No: 212225230209
+### AIM: To implement Link Analysis using HITS Algorithm in Python.
+### Description:
 The HITS (Hyperlink-Induced Topic Search) algorithm is a link analysis algorithm used to rank web pages. It identifies authority and hub pages in a network of web pages based on the structure of the links between them.
-Procedure:
+### Procedure:
 Initialization:
 
 a) Start with an initial set of authority and hub scores for each page.
@@ -41,7 +41,7 @@ Visualization:
 
 Visualize using bar chart to represent authority and hub scores.
 
-Program:
+### PROGRAM:
 ```
 import numpy as np
 import matplotlib.pyplot as plt
@@ -162,7 +162,7 @@ plt.tight_layout()
 plt.show()
 ```
 Output:
-<img width="838" height="627" alt="image" src="https://github.com/user-attachments/assets/1f520b22-ba9b-450f-887b-d0f5c6a4b5a2" />
+<img width="556" height="132" alt="image" src="https://github.com/user-attachments/assets/f9373053-68db-4ea6-b4df-b907747f0fb5" />
 <img width="838" height="627" alt="image" src="https://github.com/user-attachments/assets/f3f251cf-2278-4a4b-a53c-188ab8842e76" />
 
 Result:
