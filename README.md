@@ -161,9 +161,9 @@ plt.legend()
 plt.tight_layout()
 plt.show()
 ```
-Output:
+### Output:
 <img width="556" height="132" alt="image" src="https://github.com/user-attachments/assets/f9373053-68db-4ea6-b4df-b907747f0fb5" />
 <img width="838" height="627" alt="image" src="https://github.com/user-attachments/assets/f3f251cf-2278-4a4b-a53c-188ab8842e76" />
 
-Result:
+### Result:
 Therefore, Link Analysis using HITS Algorithm in Python is implemented and executed successfully.
